@@ -78,6 +78,22 @@ class BuildInvoke_dotnet10_cookiecutter_aws_sam_quick_start_web_dotnet(
     should_test_lint = False
 
 
+class BuildInvoke_dotnet10_cookiecutter_aws_sam_eventbridge_hello_world_dotnet(
+    BuildInvokeBase.DotNetCoreExtraRerunBuildInvokeBase
+):
+    use_container = False
+    directory = "dotnet10/event-bridge"
+    should_test_lint = False
+
+
+class BuildInvoke_dotnet10_cookiecutter_aws_sam_eventbridge_schema_dotnet(
+    BuildInvokeBase.DotNetCoreExtraRerunBuildInvokeBase
+):
+    use_container = False
+    directory = "dotnet10/event-bridge-schema"
+    should_test_lint = False
+
+
 #
 # Image templates
 #

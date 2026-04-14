@@ -189,6 +189,23 @@
       "appTemplate": "quick-start-s3",
       "packageType": "Zip",
       "useCaseName": "Data processing"
+    },
+    {
+      "directory": "dotnet8/event-bridge",
+      "displayName": "EventBridge Hello World",
+      "dependencyManager": "cli-package",
+      "appTemplate": "eventBridge-hello-world",
+      "packageType": "Zip",
+      "useCaseName": "Infrastructure event management"
+    },
+    {
+      "directory": "dotnet8/event-bridge-schema",
+      "displayName": "EventBridge App from scratch (100+ Event Schemas)",
+      "dependencyManager": "cli-package",
+      "appTemplate": "eventBridge-schema-app",
+      "isDynamicTemplate": "True",
+      "packageType": "Zip",
+      "useCaseName": "Infrastructure event management"
     }
   ],
   "dotnet10": [
@@ -271,8 +288,25 @@
       "appTemplate": "quick-start-s3",
       "packageType": "Zip",
       "useCaseName": "Data processing"
+    },
+    {
+      "directory": "dotnet10/event-bridge",
+      "displayName": "EventBridge Hello World",
+      "dependencyManager": "cli-package",
+      "appTemplate": "eventBridge-hello-world",
+      "packageType": "Zip",
+      "useCaseName": "Infrastructure event management"
+    },
+    {
+      "directory": "dotnet10/event-bridge-schema",
+      "displayName": "EventBridge App from scratch (100+ Event Schemas)",
+      "dependencyManager": "cli-package",
+      "appTemplate": "eventBridge-schema-app",
+      "isDynamicTemplate": "True",
+      "packageType": "Zip",
+      "useCaseName": "Infrastructure event management"
     }
-  ],  
+  ],
   "go (provided.al2)": [
     {
       "directory": "al2/go/hello",

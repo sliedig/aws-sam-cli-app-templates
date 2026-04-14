@@ -65,3 +65,15 @@ class UnitTest_dotnet8_cookiecutter_aws_sam_quick_start_sqs(UnitTestBase.DotNetC
     directory = "dotnet8/sqs"
     code_directories = ["test/SQSEventSource.Tests"]
     should_test_lint = False
+
+
+class UnitTest_dotnet8_cookiecutter_aws_sam_eventbridge_hello_world(UnitTestBase.DotNetCoreUnitTestBase):
+    directory = "dotnet8/event-bridge"
+    code_directories = ["test/EventBridgeSource.Tests"]
+    should_test_lint = False
+
+
+class UnitTest_dotnet8_cookiecutter_aws_sam_eventbridge_schema(UnitTestBase.DotNetCoreUnitTestBase):
+    directory = "dotnet8/event-bridge-schema"
+    code_directories = ["HelloWorldFunction/test/EventBridgeSchema.Tests"]
+    should_test_lint = False
